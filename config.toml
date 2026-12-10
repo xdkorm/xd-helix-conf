@@ -5,3 +5,4 @@ insert = "bar"
 
 [editor]
 default-yank-register = "+"
+true-color = true
